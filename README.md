@@ -3,7 +3,6 @@
 ![Python](https://img.shields.io/badge/Python-3.8-blue)
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-green)
 ![Scikit-Learn](https://img.shields.io/badge/ML-Scikit--Learn-orange)
-![License](https://img.shields.io/badge/License-MIT-lightgrey)
 
 A machine learning system that predicts **customer churn** for a telecom company using customer account information and service usage.
 
@@ -204,8 +203,6 @@ Advantages:
 - handles tabular data well
 - strong predictive performance
 
-The **Random Forest model achieved the best performance** and was selected for deployment.
-
 ---
 
 # Model Performance
@@ -341,12 +338,6 @@ Important metrics:
 * churn prediction rate
 * model accuracy on new data
 * data drift
-
-Monitoring tools may include:
-
-* Prometheus
-* Grafana
-* EvidentlyAI
 
 ---
 
